@@ -1,0 +1,304 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "freelance": "Freelance",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "hero": {
+    "badge": "Backend Developer · Available for freelance projects",
+    "cta_hire": "Hire me",
+    "cta_experience": "See experience"
+  },
+  "about": {
+    "title": "About me",
+    "p1": "I'm a backend developer with experience in corporate systems, automation and API integration. Graduated from SPTECH School with emphasis in Software Engineering, Distributed Architecture and Cloud.",
+    "p2": "I spent 3 years at Deloitte building REST APIs, Python data pipelines, Full Stack applications in C# and AI systems using RAG architectures. Currently at Capgemini working on infrastructure management and CMDB for a corporate client.",
+    "p3": "I have a registered company (CNPJ) and am available for projects and consulting outside business hours — especially in backend development, automation and integrations with WhatsApp Business API and Oracle Cloud.",
+    "location": "São Paulo – SP | Remote/Hybrid",
+    "available": "✅ Available for freelance",
+    "lang_en": "🇺🇸 Intermediate English",
+    "lang_es": "🇵🇪 Native Spanish"
+  },
+  "skills": {
+    "title": "Technical Skills"
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "education_title": "Education",
+    "education_school": "SPTECH School — Graduated: Jun/2024",
+    "education_desc": "Emphasis in Software Engineering, Distributed Systems Architecture, REST API Development and Cloud Computing (AWS, Azure, OCI).",
+    "jobs": [
+      {
+        "role": "Solutions Consultant II",
+        "company": "Capgemini",
+        "period": "May/2026 – Present",
+        "current": true,
+        "highlights": [
+          "CMDB management: inventory and control of Configuration Items for a corporate client.",
+          "SSL certificate management via MMC and OpenSSL.",
+          "Cyberhygiene: tracking critical dates and aligning IT teams."
+        ]
+      },
+      {
+        "role": "Mid-level Systems Analyst",
+        "company": "Deloitte",
+        "period": "Feb/2026 – May/2026",
+        "current": false,
+        "highlights": [
+          "Fullstack development in C#: improvements, code maintenance, bug fixing, CSV report optimization and access management via RBAC.",
+          "Application development with Power Platform (PowerApps, Power Automate and SharePoint Online).",
+          "Fullstack development of AI-based applications: RAG, agents and chatbots with conversational history and cost control.",
+          "Client-side Angular interfaces for chatbots."
+        ]
+      },
+      {
+        "role": "Junior Systems Analyst",
+        "company": "Deloitte",
+        "period": "Aug/2024 – Feb/2026",
+        "current": false,
+        "highlights": [
+          "Fullstack development in C#: improvements, code maintenance, bug fixing, CSV report optimization and access management via RBAC.",
+          "Application development with Power Platform (PowerApps, Power Automate and SharePoint Online).",
+          "Fullstack development of AI-based applications: RAG, agents and chatbots with conversational history and cost control.",
+          "Integrations and maintenance of third-party corporate systems for contract and digital signature management."
+        ]
+      },
+      {
+        "role": "Application Support (Intern)",
+        "company": "Deloitte",
+        "period": "Mar/2023 – Jul/2024",
+        "current": false,
+        "highlights": [
+          "Support of corporate SharePoint applications with Nintex automations.",
+          "Participation in Full Stack C# MVC application development in CMS style.",
+          "Direct communication with business areas, understanding the impact of delivered solutions."
+        ]
+      },
+      {
+        "role": "Extension Project – Fullstack",
+        "company": "SPTECH & EasyFind",
+        "period": "Jun/2023 – Jun/2024",
+        "current": false,
+        "highlights": [
+          "Microservices with Spring Boot and React interfaces.",
+          "AWS infrastructure with Terraform and Ansible automations.",
+          "CI/CD pipelines with GitHub Actions (build, validations and deploy)."
+        ]
+      }
+    ]
+  },
+  "freelance": {
+    "title": "Available for Freelance",
+    "subtitle": "I have a registered company (CNPJ) and take on projects outside business hours. If you need backend development, automation or integrations, let's talk.",
+    "services": [
+      {
+        "title": "APIs & Backend",
+        "desc": "REST API development with Python (Django, FastAPI), C# or Node.js. System integration."
+      },
+      {
+        "title": "Automation & Integration",
+        "desc": "WhatsApp Business API, Power Platform automations, data pipelines and ETL."
+      },
+      {
+        "title": "Cloud & DevOps",
+        "desc": "Deploy and configuration on AWS, Azure or Oracle OCI. CI/CD pipelines with GitHub Actions and Ansible."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's talk?",
+    "subtitle": "Open to freelance projects, consulting and collaborations. Reach out by email, LinkedIn or WhatsApp.",
+    "legal_prefix": "Read my",
+    "privacy_link": "Privacy Policy",
+    "terms_link": "Terms of Use",
+    "legal_suffix": "."
+  },
+  "footer": {
+    "description": "Backend developer & digital entrepreneur, building solutions with technology and automation.",
+    "links_title": "Links",
+    "legal_title": "Legal",
+    "rights": "All rights reserved."
+  },
+  "privacy": {
+    "back": "← Back to home",
+    "title": "Privacy Policy",
+    "updated": "Last updated:",
+    "nav_home": "← Home",
+    "nav_terms": "Terms of Use →",
+    "s1_title": "1. Data Controller",
+    "s1_p1": "This Privacy Policy applies to all services, applications and integrations developed and operated by",
+    "s1_p1b": "(\"we\", \"our\" or \"Operator\").",
+    "s1_p2": "For questions or to exercise your rights, contact us at:",
+    "s2_title": "2. Data We Collect",
+    "s2_intro": "We may collect the following categories of personal data:",
+    "s2_items": [
+      "<strong>Identification data:</strong> full name, phone number (including WhatsApp number), email address.",
+      "<strong>Communication data:</strong> messages exchanged through our WhatsApp Business integrations, conversation history and message metadata (timestamp, delivery status).",
+      "<strong>Usage data:</strong> information about how you interact with our services, including access logs, IP address and device type.",
+      "<strong>Voluntarily provided data:</strong> any information you send us directly via forms, email or other channels."
+    ],
+    "s2_not": "<strong>Data we do not collect:</strong> we do not collect financial data such as credit card numbers, biometric data, precise location data or any special category of sensitive data without explicit consent.",
+    "s3_title": "3. How We Use Your Data",
+    "s3_intro": "We use collected data for the following purposes:",
+    "s3_items": [
+      "Provide the services contracted or requested by you.",
+      "Manage and respond to communications via WhatsApp Business API.",
+      "Improve the quality, security and performance of our systems.",
+      "Comply with applicable legal and regulatory obligations.",
+      "Send service-related communications (notifications, updates, technical support).",
+      "Analyze usage patterns in aggregated and anonymized form for continuous improvement."
+    ],
+    "s3_note": "We do not use your data for third-party advertising purposes or for automated decision-making with significant effects without your knowledge.",
+    "s4_title": "4. Sharing with Third Parties",
+    "s4_intro": "We may share your data only in the following circumstances, and always with adequate security guarantees:",
+    "s4_items": [
+      "<strong>Meta Platforms (WhatsApp Business API):</strong> when using our WhatsApp integrations, messages travel through Meta's infrastructure. Meta's use of your data is governed by the <a href=\"https://www.whatsapp.com/legal/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 hover:underline\">WhatsApp Privacy Policy</a> and Meta's Terms of Service.",
+      "<strong>Infrastructure providers:</strong> hosting services (Vercel, Oracle Cloud Infrastructure) for system operations. These providers act as data processors and are subject to data protection agreements.",
+      "<strong>Legal compliance:</strong> when required by law, court order or competent authority."
+    ],
+    "s4_note": "<strong>We do not sell</strong> your personal data to third parties, under any circumstances.",
+    "s5_title": "5. Legal Basis for Processing",
+    "s5_intro": "The processing of your personal data is based on the following legal grounds (LGPD, art. 7):",
+    "s5_items": [
+      "<strong>Contract performance:</strong> to provide the services requested by you.",
+      "<strong>Legitimate interest:</strong> to improve services and information security.",
+      "<strong>Consent:</strong> where applicable, we request express consent.",
+      "<strong>Legal obligation:</strong> to comply with legal requirements."
+    ],
+    "s6_title": "6. Data Retention",
+    "s6_intro": "We retain your personal data for the period necessary to fulfill the purposes described in this policy, or as required by law. Specifically:",
+    "s6_items": [
+      "WhatsApp communication logs: up to <strong>6 months</strong>, unless required by law.",
+      "Contact and registration data: while the service is active or until deletion request.",
+      "Technical access logs: up to <strong>6 months</strong> as per Brazilian Internet Civil Framework."
+    ],
+    "s6_note": "After the retention period, data is securely deleted or anonymized.",
+    "s7_title": "7. Data Security",
+    "s7_intro": "We adopt appropriate technical and organizational measures to protect your data against unauthorized access, loss, destruction or improper disclosure, including:",
+    "s7_items": [
+      "Encrypted communications via HTTPS/TLS.",
+      "Role-based access control (principle of least privilege).",
+      "Access monitoring and audit logs.",
+      "Use of certified cloud infrastructure (Vercel, Oracle OCI)."
+    ],
+    "s8_title": "8. Your Rights (LGPD)",
+    "s8_intro": "Under the Brazilian General Data Protection Law (Law No. 13,709/2018), you have the following rights:",
+    "s8_items": [
+      "<strong>Confirmation and access:</strong> confirm whether we process your data and access it.",
+      "<strong>Correction:</strong> request correction of incomplete, inaccurate or outdated data.",
+      "<strong>Anonymization or deletion:</strong> request anonymization or deletion of unnecessary data.",
+      "<strong>Portability:</strong> receive your data in a structured format.",
+      "<strong>Consent withdrawal:</strong> withdraw consent at any time.",
+      "<strong>Objection:</strong> object to processing based on legitimate interest."
+    ],
+    "s8_note": "To exercise these rights, send an email to {email}. We will respond within <strong>15 business days</strong>.",
+    "s9_title": "9. Use of Meta APIs",
+    "s9_intro": "Our services may use the <strong>WhatsApp Business API</strong> and other APIs from Meta Platforms, Inc. When interacting with us via WhatsApp or other Meta platforms:",
+    "s9_items": [
+      "Messages are processed by Meta's infrastructure, subject to their own policies.",
+      "We use the APIs exclusively for the purposes described in this policy and as permitted by <a href=\"https://developers.facebook.com/docs/whatsapp/business-management-api/guides/policy\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 hover:underline\">Meta's Platform Policies</a>.",
+      "We do not store message content beyond what is necessary for service delivery.",
+      "Users may stop communications with us via WhatsApp at any time by sending the word <strong>\"STOP\"</strong> or similar."
+    ],
+    "s10_title": "10. Cookies and Tracking",
+    "s10_p": "This website may use essential technical cookies for platform functionality. We do not use third-party tracking cookies for behavioral advertising without consent.",
+    "s11_title": "11. International Transfer",
+    "s11_p": "When using services integrated with Meta (USA) or Oracle Cloud infrastructure, your data may be transferred to servers outside Brazil. We ensure such transfers occur with adequate safeguards required by the LGPD, including standard contractual clauses.",
+    "s12_title": "12. Changes to This Policy",
+    "s12_p": "We may update this Privacy Policy periodically. The most recent version will always be available on this page, with the last updated date shown at the top. Material changes will be communicated with reasonable advance notice.",
+    "s13_title": "13. Contact",
+    "s13_intro": "For any questions related to privacy, data protection or exercising your rights:",
+    "s13_service": "Service:"
+  },
+  "terms": {
+    "back": "← Back to home",
+    "title": "Terms of Use",
+    "updated": "Last updated:",
+    "nav_home": "← Home",
+    "nav_privacy": "← Privacy Policy",
+    "s1_title": "1. Acceptance of Terms",
+    "s1_p1": "By accessing or using any service, application, integration or bot developed and operated by",
+    "s1_p1b": "(\"Operator\", \"we\"), you (\"User\") agree to these Terms of Use in their entirety.",
+    "s1_p2": "If you do not agree to these terms, do not use the services. Continued use after changes published on this page constitutes acceptance of the new conditions.",
+    "s2_title": "2. Description of Services",
+    "s2_intro": "The services include, but are not limited to:",
+    "s2_items": [
+      "Development of automation systems and API integrations.",
+      "Implementation and operation of bots and assistants via <strong>WhatsApp Business API</strong> (Meta Platforms).",
+      "Integration with corporate platforms, including Oracle Cloud.",
+      "Development of web applications and management portals.",
+      "Software consulting and development on demand."
+    ],
+    "s2_note": "Specific contracted services will be defined in a proposal or supplementary agreement between the parties.",
+    "s3_title": "3. Permitted Use",
+    "s3_intro": "By using our services, you agree to:",
+    "s3_items": [
+      "Provide true, accurate and up-to-date information when requested.",
+      "Use the services only for lawful purposes and in accordance with applicable Brazilian and international law.",
+      "Respect the usage policies of integrated platforms (Meta, WhatsApp, Oracle, etc.).",
+      "Not transmit spam, malicious content or unsolicited bulk messages.",
+      "Maintain the confidentiality of any access credentials provided."
+    ],
+    "s4_title": "4. Prohibited Use",
+    "s4_intro": "The following are expressly prohibited:",
+    "s4_items": [
+      "Using the services to send unauthorized messages, spam or abusive marketing via WhatsApp or any other channel.",
+      "Attempting to circumvent, hack or compromise the security of the systems and integrations.",
+      "Using the services for illegal, fraudulent activities or those that violate third-party rights.",
+      "Reproducing, copying, selling or reselling any part of the services without express written authorization.",
+      "Collecting third-party data through the integrations without proper consent from the data subjects.",
+      "Violating Meta's WhatsApp Business Platform Policies or any acceptable use policy of integrated third-party services."
+    ],
+    "s5_title": "5. Third-Party Services (Meta / WhatsApp)",
+    "s5_p1": "Our services may include integrations with third-party platforms, especially the <strong>WhatsApp Business API</strong> provided by Meta Platforms, Inc.",
+    "s5_items": [
+      "Use of the WhatsApp platform is subject to the <a href=\"https://www.whatsapp.com/legal/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 hover:underline\">WhatsApp Terms of Service</a> and the <a href=\"https://developers.facebook.com/docs/whatsapp/business-management-api/guides/policy\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 hover:underline\">Meta Platform Policies</a>.",
+      "We are not responsible for interruptions, policy changes or discontinuation of Meta's or other third parties' services.",
+      "The User acknowledges that messages sent via WhatsApp Business travel through Meta's infrastructure, subject to their privacy policies."
+    ],
+    "s6_title": "6. Intellectual Property",
+    "s6_p1": "All content, source code, design, trademarks, logos and materials developed by",
+    "s6_p1b": "are their exclusive intellectual property, protected by Brazilian copyright and industrial property laws.",
+    "s6_p2": "Solutions developed under a specific contract will have intellectual property defined in the terms of the agreement signed between the parties.",
+    "s7_title": "7. Availability and Support",
+    "s7_intro": "We commit to best efforts to keep the services available. However, we do not guarantee uninterrupted availability, especially due to:",
+    "s7_items": [
+      "Scheduled or emergency maintenance.",
+      "Failures in third-party infrastructure providers (Vercel, Oracle, Meta).",
+      "Force majeure or events beyond our control."
+    ],
+    "s7_note": "Support will be provided as agreed in a specific contract or proposal.",
+    "s8_title": "8. Limitation of Liability",
+    "s8_intro": "To the maximum extent permitted by applicable law, the Operator is not liable for:",
+    "s8_items": [
+      "Indirect, incidental or consequential damages arising from use of the services.",
+      "Losses resulting from changes in third-party policies or APIs (Meta, Oracle, etc.).",
+      "Misuse of the services by the User or third parties with the User's credentials.",
+      "Content of messages sent by the User through the integrations."
+    ],
+    "s8_note": "The Operator's total liability in any case is limited to the amount paid by the User for the service in the last 3 (three) months.",
+    "s9_title": "9. Privacy",
+    "s9_p": "The processing of personal data within the scope of these services is governed by our",
+    "s9_link": "Privacy Policy",
+    "s9_p2": ", which is an integral part of these Terms of Use.",
+    "s10_title": "10. Termination",
+    "s10_intro": "The Operator reserves the right to suspend or terminate access to the services, without prior notice, in case of:",
+    "s10_items": [
+      "Violation of these Terms of Use.",
+      "Fraudulent or illegal activity.",
+      "Request from a competent authority."
+    ],
+    "s10_note": "The User may terminate use of the services at any time by written notice to the contact email indicated below.",
+    "s11_title": "11. Governing Law and Jurisdiction",
+    "s11_p": "These Terms of Use are governed by the laws of the Federative Republic of Brazil. The court of the Operator's domicile is elected to resolve any disputes arising from these terms, with express waiver of any other, however privileged.",
+    "s12_title": "12. Changes to Terms",
+    "s12_p": "We may update these Terms of Use at any time. The current version will always be available on this page, with the last updated date indicated at the top. We recommend that the User review periodically.",
+    "s13_title": "13. Contact",
+    "s13_intro": "For questions, requests or communications related to these Terms:",
+    "s13_service": "Service:"
+  }
+}
