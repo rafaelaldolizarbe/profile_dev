@@ -60,6 +60,7 @@ export default function Header() {
         <div className="hidden md:flex items-center gap-5 text-sm font-medium">
           <Link href={`${base}/#sobre`} className="hover:text-cyan-400 transition-colors">{t("about")}</Link>
           <Link href={`${base}/#habilidades`} className="hover:text-cyan-400 transition-colors">{t("skills")}</Link>
+          <Link href={`${base}/#projetos`} className="hover:text-cyan-400 transition-colors">{t("projects")}</Link>
           <Link href={`${base}/#experiencia`} className="hover:text-cyan-400 transition-colors">{t("experience")}</Link>
           <Link href={`${base}/#freelance`} className="hover:text-cyan-400 transition-colors">{t("freelance")}</Link>
           <Link href={`${base}/#contato`} className="hover:text-cyan-400 transition-colors">{t("contact")}</Link>
@@ -111,6 +112,7 @@ export default function Header() {
         <nav className="md:hidden bg-slate-800 px-4 pb-4 flex flex-col gap-3 text-sm font-medium">
           <Link href={`${base}/#sobre`} onClick={() => setMenuOpen(false)} className="hover:text-cyan-400 transition-colors py-1">{t("about")}</Link>
           <Link href={`${base}/#habilidades`} onClick={() => setMenuOpen(false)} className="hover:text-cyan-400 transition-colors py-1">{t("skills")}</Link>
+          <Link href={`${base}/#projetos`} onClick={() => setMenuOpen(false)} className="hover:text-cyan-400 transition-colors py-1">{t("projects")}</Link>
           <Link href={`${base}/#experiencia`} onClick={() => setMenuOpen(false)} className="hover:text-cyan-400 transition-colors py-1">{t("experience")}</Link>
           <Link href={`${base}/#freelance`} onClick={() => setMenuOpen(false)} className="hover:text-cyan-400 transition-colors py-1">{t("freelance")}</Link>
           <Link href={`${base}/#contato`} onClick={() => setMenuOpen(false)} className="hover:text-cyan-400 transition-colors py-1">{t("contact")}</Link>

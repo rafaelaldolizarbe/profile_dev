@@ -1,5 +1,8 @@
-import { useTranslations, useLocale } from "next-intl";
+import { getTranslations, getLocale } from "next-intl/server";
 import Link from "next/link";
+import { getProjects } from "../../src/lib/projects";
+import { getJobs } from "../../src/lib/jobs";
+import { getServices } from "../../src/lib/services";
 
 const skillCategories: Record<string, string[]> = {
   "Backend": ["Python", "C#", "Java", "JavaScript", "Django REST", "FastAPI", "Spring Boot", "ASP.NET MVC"],
@@ -8,16 +11,14 @@ const skillCategories: Record<string, string[]> = {
   "Frontend & Dados": ["React", "Angular", "SQL", "Pandas", "Jupyter Notebook", "Power Platform"],
 };
 
-type Job = { role: string; company: string; period: string; current: boolean; highlights: string[] };
-type Service = { title: string; desc: string };
-
-export default function Home() {
-  const t = useTranslations();
-  const locale = useLocale();
+export default async function Home() {
+  const t = await getTranslations();
+  const locale = await getLocale();
   const base = `/${locale}`;
 
-  const jobs: Job[] = t.raw("experience.jobs");
-  const services: Service[] = t.raw("freelance.services");
+  const projects = await getProjects(locale);
+  const jobs = await getJobs(locale);
+  const services = await getServices(locale);
 
   return (
     <>
@@ -115,13 +116,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Projetos — cai fora se a API do backend estiver fora do ar (getProjects retorna []) */}
+      {projects.length > 0 && (
+        <section id="projetos" className="max-w-5xl mx-auto px-4 py-20">
+          <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-10">{t("nav.projects")}</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {projects.map((project) => (
+              <div key={project.id} className="bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+                <h3 className="font-bold text-slate-900 dark:text-white mb-2">{project.title}</h3>
+                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{project.shortDescription}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Experiência */}
       <section id="experiencia" className="max-w-5xl mx-auto px-4 py-20 bg-slate-50 dark:bg-slate-950">
         <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-10">{t("experience.title")}</h2>
         <div className="space-y-6">
           {jobs.map((exp) => (
             <div
-              key={exp.role + exp.company}
+              key={exp.id}
               className={`rounded-xl border p-6 hover:shadow-md transition-shadow ${
                 exp.current
                   ? "bg-blue-50 dark:bg-blue-950 border-blue-200 dark:border-blue-800"
@@ -167,7 +183,7 @@ export default function Home() {
           <p className="text-slate-500 dark:text-slate-400 mb-10 max-w-2xl">{t("freelance.subtitle")}</p>
           <div className="grid sm:grid-cols-3 gap-6">
             {services.map((service) => (
-              <div key={service.title} className="bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+              <div key={service.id} className="bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
                 <h3 className="font-bold text-slate-900 dark:text-white mb-2">{service.title}</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{service.desc}</p>
               </div>
@@ -188,7 +204,7 @@ export default function Home() {
             <a href="https://www.linkedin.com/in/rafael-aldo" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center border border-slate-500 hover:border-cyan-400 hover:text-cyan-400 px-8 py-4 rounded-lg transition-colors">
               LinkedIn
             </a>
-            <a href="https://wa.me/5511976677435" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-8 py-4 rounded-lg transition-colors">
+            <a href="https://wa.me/5511983028543" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-8 py-4 rounded-lg transition-colors">
               WhatsApp
             </a>
           </div>
